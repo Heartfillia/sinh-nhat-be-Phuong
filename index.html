@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Sinh Nhật Tình Yêu Của Anh ✨</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts hỗ trợ Tiếng Việt chuẩn đẹp -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Be Vietnam Pro', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        script: ['Dancing Script', 'cursive'],
+                    },
+                    colors: {
+                        cosmic: '#090514',
+                        velvet: '#160b28',
+                        roseGold: '#f7c59f',
+                        blush: '#ff6b9d',
+                        starlight: '#ffeaa7'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Nền vũ trụ huyền ảo & hiệu ứng Aurora */
+        body {
+            background-color: #090514;
+            color: #fff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .aurora-bg {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background: 
+                radial-gradient(circle at 15% 20%, rgba(255, 107, 157, 0.2) 0%, transparent 45%),
+                radial-gradient(circle at 85% 30%, rgba(138, 43, 226, 0.24) 0%, transparent 50%),
+                radial-gradient(circle at 50% 80%, rgba(247, 197, 159, 0.16) 0%, transparent 50%),
+                linear-gradient(180deg, #070312 0%, #140826 50%, #090514 100%);
+            animation: auroraShift 15s ease-in-out infinite alternate;
+        }
+
+        @keyframes auroraShift {
+            0% { filter: hue-rotate(0deg) brightness(1); }
+            100% { filter: hue-rotate(15deg) brightness(1.1); }
+        }
+
+        /* Hiệu ứng kính mờ (Glassmorphism) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+        }
+
+        .glass-gold {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(247, 197, 159, 0.07));
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(247, 197, 159, 0.35);
+            box-shadow: 0 10px 40px rgba(255, 107, 157, 0.18);
+        }
+
+        /* Chữ phát sáng lấp lánh */
+        .glow-text {
+            background: linear-gradient(to right, #ffeaa7, #ff9ff3, #f7c59f, #ffeaa7);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shineText 4s linear infinite;
+            text-shadow: 0 0 30px rgba(255, 159, 243, 0.35);
+        }
+
+        @keyframes shineText {
+            to { background-position: 200% center; }
+        }
+
+        /* Chế độ Sửa Chữ Trực Tiếp (Live Edit Mode) */
+        body.live-edit-active [data-editable] {
+            outline: 2px dashed rgba(255, 234, 167, 0.75);
+            outline-offset: 4px;
+            border-radius: 8px;
+            cursor: text;
+            transition: all 0.2s ease;
+            background-color: rgba(255, 107, 157, 0.08);
+        }
+        body.live-edit-active [data-editable]:hover,
+        body.live-edit-active [data-editable]:focus {
+            outline: 2px solid #ff6b9d;
+            background-color: rgba(255, 107, 157, 0.18);
+            box-shadow: 0 0 15px rgba(255, 107, 157, 0.4);
+        }
+        /* Fix màu chữ cho element có glow-text khi đang sửa trực tiếp */
+        body.live-edit-active .glow-text[data-editable] {
+            -webkit-text-fill-color: #ffeaa7 !important;
+            background: none !important;
+        }
+
+        /* Hộp quà 3D màn hình mở đầu */
+        .gift-box-container {
+            perspective: 1000px;
+            cursor: pointer;
+        }
+
+        .gift-box {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin: 0 auto;
+            transform-style: preserve-3d;
+            animation: floatBox 3s ease-in-out infinite;
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .gift-box:hover {
+            transform: scale(1.08) rotateY(10deg);
+        }
+
+        @keyframes floatBox {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-14px); }
+        }
+
+        .gift-lid {
+            position: absolute;
+            top: 0;
+            left: -8px;
+            width: 166px;
+            height: 38px;
+            background: linear-gradient(135deg, #ff6b9d, #c44569);
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.5);
+            z-index: 2;
+            transition: all 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+        }
+
+        .gift-body {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 150px;
+            height: 118px;
+            background: linear-gradient(135deg, #f8a5c2, #e66767);
+            border-radius: 0 0 14px 14px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 -10px 20px rgba(0,0,0,0.15);
+        }
+
+        .gift-ribbon-v {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 26px;
+            height: 100%;
+            background: linear-gradient(to right, #ffeaa7, #f7c59f, #ffeaa7);
+            box-shadow: 0 0 12px rgba(255, 234, 167, 0.6);
+        }
+
+        .gift-bow {
+            position: absolute;
+            top: -28px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 32px;
+        }
+        .gift-bow::before, .gift-bow::after {
+            content: '';
+            position: absolute;
+            width: 34px;
+            height: 28px;
+            border: 6px solid #ffeaa7;
+            border-radius: 50% 50% 0 50%;
+            transform: rotate(-30deg);
+            box-shadow: 0 0 15px rgba(255, 234, 167, 0.7);
+        }
+        .gift-bow::after {
+            right: 0;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(30deg);
+        }
+
+        .gift-box.opened .gift-lid {
+            transform: translateY(-90px) rotate(-25deg) scale(1.1);
+            opacity: 0;
+        }
+
+        /* Thẻ Polaroid lật 3D */
+        .polaroid-scene {
+            perspective: 1200px;
+        }
+
+        .polaroid-card {
+            position: relative;
+            width: 100%;
+            height: 410px;
+            transform-style: preserve-3d;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+
+        .polaroid-card.is-flipped {
+            transform: rotateY(180deg);
+        }
+
+        .polaroid-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 18px;
+            overflow: hidden;
+        }
+
+        .polaroid-front {
+            background: #fdfbf7;
+            color: #2d1e2f;
+            padding: 14px 14px 20px 14px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .polaroid-back {
+            background: linear-gradient(145deg, #251138, #140824);
+            border: 1px solid rgba(247, 197, 159, 0.4);
+            transform: rotateY(180deg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(255, 107, 157, 0.25);
+        }
+
+        /* Bánh sinh nhật 3D CSS & Ngọn nến lung linh */
+        .cake-wrapper {
+            position: relative;
+            width: 280px;
+            height: 250px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+        }
+
+        .cake-plate {
+            width: 280px;
+            height: 16px;
+            background: linear-gradient(90deg, #dcdde1, #ffffff, #dcdde1);
+            border-radius: 50%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+        }
+
+        .cake-layer-bottom {
+            width: 230px;
+            height: 75px;
+            background: linear-gradient(180deg, #ff85a2 0%, #f75990 100%);
+            border-radius: 16px 16px 8px 8px;
+            position: relative;
+            margin-bottom: -6px;
+            box-shadow: inset 0 -8px 15px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .cake-layer-top {
+            width: 170px;
+            height: 62px;
+            background: linear-gradient(180deg, #ffc2d1 0%, #ff8fab 100%);
+            border-radius: 14px 14px 6px 6px;
+            position: relative;
+            margin-bottom: -5px;
+            z-index: 2;
+            box-shadow: inset 0 -6px 12px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .frosting-drip {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 22px;
+            background: #fff8f0;
+            border-radius: 12px 12px 20px 20px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+
+        .candles-row {
+            display: flex;
+            gap: 22px;
+            z-index: 3;
+            margin-bottom: -2px;
+        }
+
+        .candle {
+            width: 12px;
+            height: 46px;
+            background: repeating-linear-gradient(45deg, #fff, #fff 5px, #ffd166 5px, #ffd166 10px);
+            border-radius: 4px;
+            position: relative;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+
+        .candle::before {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 6px;
+            background: #333;
+        }
+
+        .flame {
+            position: absolute;
+            top: -26px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 14px;
+            height: 22px;
+            background: radial-gradient(ellipse at bottom, #fff 10%, #ffdd59 45%, #ff5e57 90%);
+            border-radius: 50% 50% 35% 35%;
+            box-shadow: 0 0 18px #ffdd59, 0 0 35px #ff9f43;
+            animation: flicker 0.18s infinite alternate;
+            transform-origin: bottom center;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .flame.blown-out {
+            opacity: 0;
+            transform: translateX(-50%) scale(0);
+        }
+
+        .smoke {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .smoke.rising {
+            animation: smokeRise 1.5s ease-out forwards;
+        }
+
+        @keyframes flicker {
+            0% { transform: translateX(-50%) scale(1) rotate(-2deg); }
+            100% { transform: translateX(-50%) scale(1.08, 0.94) rotate(2deg); }
+        }
+
+        @keyframes smokeRise {
+            0% { opacity: 0.8; transform: translate(-50%, 0) scale(1); }
+            100% { opacity: 0; transform: translate(-30%, -45px) scale(2.8); }
+        }
+
+        /* Sóng nhạc Equalizer */
+        .eq-bar {
+            width: 3px;
+            background: #ff6b9d;
+            border-radius: 2px;
+            height: 6px;
+            transition: height 0.2s ease;
+        }
+        .playing .eq-bar:nth-child(1) { animation: eqBounce 0.6s infinite alternate; }
+        .playing .eq-bar:nth-child(2) { animation: eqBounce 0.4s infinite alternate 0.2s; }
+        .playing .eq-bar:nth-child(3) { animation: eqBounce 0.7s infinite alternate 0.1s; }
+        .playing .eq-bar:nth-child(4) { animation: eqBounce 0.5s infinite alternate 0.3s; }
+
+        @keyframes eqBounce {
+            0% { height: 4px; }
+            100% { height: 16px; }
+        }
+
+        /* Hiệu ứng tem đóng dấu ĐÃ NHẬN trên Coupon */
+        .coupon-stamp {
+            transform: rotate(-14deg) scale(1.6);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .coupon-card.redeemed .coupon-stamp {
+            transform: rotate(-14deg) scale(1);
+            opacity: 1;
+        }
+
+        /* Tim bay theo chuột */
+        .cursor-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            animation: floatUpHeart 1.2s ease-out forwards;
+        }
+
+        @keyframes floatUpHeart {
+            0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
+            100% { opacity: 0; transform: translate(-50%, -65px) scale(1.3); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #090514; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(#ff6b9d, #8a2be2); border-radius: 10px; }
+    </style>
+</head>
+<body class="antialiased selection:bg-pink-500 selection:text-white">
+
+    <!-- Nền Aurora & Canvas Bầu Trời Sao + Pháo Hoa -->
+    <div class="aurora-bg"></div>
+    <canvas id="bgCanvas" class="fixed inset-0 pointer-events-none z-[-1]"></canvas>
+    <canvas id="fireworksCanvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+    <!-- Audio Element cho nhạc MP3 tùy chỉnh / link nhạc -->
+    <audio id="customAudioPlayer" loop preload="auto"></audio>
+
+    <!-- =========================================================================
+         1. MÀN HÌNH MỞ ĐẦU (GIFT BOX INTRO OVERLAY)
+    ========================================================================== -->
+    <div id="introOverlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#070312]/95 backdrop-blur-xl transition-all duration-1000 px-4 text-center">
+        <div class="mb-6">
+            <span class="inline-block px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold tracking-widest uppercase bg-pink-500/20 text-pink-200 border border-pink-400/30 mb-4 animate-pulse">
+                ✨ Một món quà đặc biệt dành riêng cho em ✨
+            </span>
+            <h1 class="font-script text-4xl sm:text-6xl text-roseGold drop-shadow-lg">
+                Gửi <span data-bind="recipientName">Công Chúa Nhỏ</span> Của Anh
+            </h1>
+        </div>
+
+        <!-- Hộp quà 3D -->
+        <div class="gift-box-container my-8" onclick="openBirthdayGift()">
+            <div id="giftBox" class="gift-box">
+                <div class="gift-lid">
+                    <div class="gift-bow"></div>
+                    <div class="gift-ribbon-v"></div>
+                </div>
+                <div class="gift-body">
+                    <div class="gift-ribbon-v"></div>
+                </div>
+            </div>
+        </div>
+
+        <p class="text-pink-100/80 text-sm sm:text-base max-w-md mb-8">
+            Hôm nay là ngày thế giới trở nên rực rỡ hơn vì có em xuất hiện. Chạm vào hộp quà hoặc bấm nút bên dưới nhé!
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="openBirthdayGift()" class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full font-bold text-base sm:text-lg text-white bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 shadow-[0_0_30px_rgba(255,107,157,0.6)] hover:shadow-[0_0_45px_rgba(255,107,157,0.9)] hover:scale-105 active:scale-95 transition-all duration-300">
+                <i class="fa-solid fa-gift animate-bounce"></i>
+                <span>Mở Quà Sinh Nhật</span>
+                <i class="fa-solid fa-sparkles text-yellow-200"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         THANH ĐIỀU KHIỂN NỔI TRÊN CÙNG (SỬA CHỮ TRỰC TIẾP & STUDIO TÙY CHỈNH)
+    ========================================================================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+        <!-- Trái: Trạng thái lưu tự động -->
+        <div class="pointer-events-auto glass-card px-3.5 py-2 rounded-full flex items-center gap-2 text-xs text-pink-200/80">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span id="saveStatusText">Sẵn sàng tùy chỉnh</span>
+        </div>
+
+        <!-- Phải: Các nút Sửa chữ trực tiếp + Bảng tùy chỉnh đầy đủ + Xuất file -->
+        <div class="pointer-events-auto flex items-center gap-2">
+            <!-- Nút Bật/Tắt Sửa Chữ Trực Tiếp -->
+            <button id="liveEditToggleBtn" onclick="toggleLiveEditMode()" class="glass-card px-3.5 sm:px-4 py-2 rounded-full flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-200 hover:bg-white/15 transition-all shadow-lg border border-amber-300/30">
+                <i class="fa-solid fa-pen-to-square text-amber-300"></i>
+                <span id="liveEditBtnLabel">Sửa chữ trực tiếp</span>
+            </button>
+
+            <!-- Nút Mở Studio Tùy Chỉnh (Chữ, Ảnh, Nhạc, Xuất HTML) -->
+            <button onclick="openCustomizerModal('text')" class="glass-gold px-3.5 sm:px-4 py-2 rounded-full flex items-center gap-2 text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-pink-500/40 to-amber-500/40 hover:scale-105 transition-all shadow-lg">
+                <i class="fa-solid fa-sliders text-pink-300"></i>
+                <span>Tùy chỉnh & Đổi nhạc</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Banner hướng dẫn khi đang bật Chế độ sửa chữ trực tiếp -->
+    <div id="liveEditBanner" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-40 px-5 py-2 rounded-full bg-amber-400 text-gray-950 font-bold text-xs sm:text-sm shadow-2xl flex items-center gap-3">
+        <span>✏️ Đang bật chế độ sửa chữ: Chạm vào BẤT KỲ dòng chữ nào trên web để gõ sửa trực tiếp!</span>
+        <button onclick="toggleLiveEditMode()" class="px-2.5 py-0.5 rounded-full bg-black text-white text-xs">Xong</button>
+    </div>
+
+    <!-- =========================================================================
+         THANH PHÁT NHẠC NỔI GÓC DƯỚI BÊN TRÁI (MINI MUSIC PLAYER)
+    ========================================================================== -->
+    <div id="floatingMusicPlayer" class="fixed bottom-4 left-4 z-40 glass-gold px-4 py-2.5 rounded-full flex items-center gap-3 shadow-2xl max-w-[92vw]">
+        <button onclick="toggleMusic()" class="w-9 h-9 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 flex items-center justify-center text-white shadow-md hover:scale-105 transition shrink-0">
+            <i id="miniPlayIcon" class="fa-solid fa-play text-xs"></i>
+        </button>
+        
+        <div class="flex items-end gap-0.5 h-4 shrink-0" id="eqContainer">
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+        </div>
+
+        <div class="min-w-0 pr-1">
+            <p id="currentTrackTitle" class="text-xs font-bold text-white truncate max-w-[140px] sm:max-w-[200px]">Happy Birthday (Hộp nhạc)</p>
+            <p id="currentTrackSubtitle" class="text-[10px] text-pink-200/75 truncate">Bấm "Đổi nhạc" để chọn bài hát</p>
+        </div>
+
+        <button onclick="openCustomizerModal('music')" title="Đổi bài nhạc khác" class="px-2.5 py-1 rounded-full bg-white/15 hover:bg-pink-500/40 text-[11px] font-semibold text-amber-200 transition shrink-0">
+            Đổi nhạc
+        </button>
+    </div>
+
+    <!-- =========================================================================
+         NỘI DUNG CHÍNH CỦA TRANG WEB
+    ========================================================================== -->
+    <main id="mainContent" class="opacity-0 transition-opacity duration-1000 pt-24 pb-28">
+
+        <!-- 2. HERO SECTION -->
+        <section class="min-h-[85vh] flex flex-col items-center justify-center text-center px-4 max-w-5xl mx-auto relative">
+            <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full glass-card text-roseGold text-sm sm:text-base font-semibold mb-6">
+                <i class="fa-solid fa-cake-candles text-pink-400"></i>
+                <span data-editable data-key="dateBadge">Chúc Mừng Ngày Đặc Biệt Nhất Năm ✨</span>
+            </div>
+
+            <h1 class="font-script text-5xl sm:text-7xl md:text-8xl font-bold leading-tight mb-6 py-2">
+                <span data-editable data-key="heroGreeting" class="glow-text">Happy Birthday,</span><br>
+                <span data-editable data-key="recipientName" class="glow-text">Công Chúa Nhỏ</span>!
+            </h1>
+
+            <p data-editable data-key="heroSubtitle" class="text-base sm:text-xl text-pink-100/90 max-w-2xl leading-relaxed mb-10 font-normal">
+                Cảm ơn em đã đến bên đời anh, mang theo ánh nắng ấm áp và những nụ cười ngọt ngào nhất. Chúc cô gái của anh tuổi mới luôn xinh đẹp, rạng rỡ, bình yên và mãi hạnh phúc trong vòng tay anh!
+            </p>
+
+            <!-- Bộ đếm thời gian yêu nhau / Khoảnh khắc -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 w-full max-w-2xl mb-12">
+                <div class="glass-card rounded-2xl p-4">
+                    <div data-editable data-key="stat1Val" id="loveDaysDisplay" class="text-2xl sm:text-4xl font-bold text-pink-400 font-serif">365+</div>
+                    <div data-editable data-key="stat1Label" class="text-xs sm:text-sm text-pink-100/70 mt-1">Ngày bên nhau</div>
+                </div>
+                <div class="glass-card rounded-2xl p-4">
+                    <div data-editable data-key="stat2Val" class="text-2xl sm:text-4xl font-bold text-amber-300 font-serif">∞</div>
+                    <div data-editable data-key="stat2Label" class="text-xs sm:text-sm text-pink-100/70 mt-1">Nụ cười trao nhau</div>
+                </div>
+                <div class="glass-card rounded-2xl p-4">
+                    <div data-editable data-key="stat3Val" class="text-2xl sm:text-4xl font-bold text-purple-300 font-serif">100%</div>
+                    <div data-editable data-key="stat3Label" class="text-xs sm:text-sm text-pink-100/70 mt-1">Trái tim thuộc về em</div>
+                </div>
+                <div class="glass-card rounded-2xl p-4">
+                    <div data-editable data-key="stat4Val" class="text-2xl sm:text-4xl font-bold text-rose-400 font-serif">1</div>
+                    <div data-editable data-key="stat4Label" class="text-xs sm:text-sm text-pink-100/70 mt-1">Tình yêu duy nhất</div>
+                </div>
+            </div>
+
+            <a href="#memories" class="inline-flex flex-col items-center gap-2 text-pink-200/80 hover:text-white transition-colors animate-bounce">
+                <span class="text-xs uppercase tracking-widest">Khám phá hành trình của chúng mình</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- 3. HÀNH TRÌNH KỶ NIỆM (INTERACTIVE 3D POLAROID GALLERY) -->
+        <section id="memories" class="py-20 px-4 max-w-6xl mx-auto">
+            <div class="text-center mb-14">
+                <span data-editable data-key="galleryTag" class="text-pink-400 font-semibold tracking-widest uppercase text-xs sm:text-sm">Our Sweet Memories</span>
+                <h2 data-editable data-key="galleryHeading" class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">
+                    Những Khoảnh Khắc Đẹp Nhất
+                </h2>
+                <p data-editable data-key="gallerySubheading" class="text-pink-100/75 max-w-xl mx-auto text-sm sm:text-base">
+                    Chạm vào từng tấm ảnh để lật mặt sau và đọc những dòng tâm sự anh viết riêng cho từng kỷ niệm nhé! 💌
+                </p>
+            </div>
+
+            <!-- Lưới 6 khung ảnh Polaroid 3D (Được render từ dữ liệu để đồng bộ chỉnh sửa) -->
+            <div id="polaroidGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </section>
+
+        <!-- 4. BÁNH SINH NHẬT TƯƠNG TÁC & THỔI NẾN BẮN PHÁO HOA -->
+        <section id="cakeSection" class="py-20 px-4 max-w-4xl mx-auto">
+            <div class="glass-gold rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+                <span class="inline-block px-4 py-1 rounded-full bg-amber-400/20 text-amber-200 text-xs font-bold uppercase tracking-wider mb-3">
+                    Make A Wish ✨
+                </span>
+                <h2 data-editable data-key="cakeTitle" class="font-serif text-3xl sm:text-5xl font-bold text-white mb-3">
+                    Nhắm Mắt Lại & Ước Một Điều Nhé!
+                </h2>
+                <p data-editable data-key="cakeSubtitle" class="text-pink-100/80 text-sm sm:text-base max-w-lg mx-auto mb-10">
+                    Hãy nghĩ về điều ước đẹp nhất cho tuổi mới, sau đó bấm nút "Thổi Nến & Ước Nguyện" (hoặc bật micro và thổi nhẹ vào điện thoại/máy tính)!
+                </p>
+
+                <!-- Chiếc bánh sinh nhật nhiều tầng -->
+                <div class="cake-wrapper my-6">
+                    <div class="candles-row" id="candlesContainer">
+                        <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+                        <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+                        <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+                        <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+                        <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+                    </div>
+                    <div class="cake-layer-top">
+                        <div class="frosting-drip"></div>
+                        <div class="absolute bottom-2 inset-x-0 flex justify-around text-xs">
+                            <span>🍓</span><span>💖</span><span>🍓</span>
+                        </div>
+                    </div>
+                    <div class="cake-layer-bottom">
+                        <div class="frosting-drip"></div>
+                        <div class="absolute bottom-3 inset-x-0 flex justify-around text-sm">
+                            <span>✨</span><span>🍒</span><span>🌸</span><span>🍒</span><span>✨</span>
+                        </div>
+                    </div>
+                    <div class="cake-plate"></div>
+                </div>
+
+                <!-- Lời chúc bí mật hiện ra sau khi thổi nến -->
+                <div id="secretWishBox" class="hidden my-8 p-6 rounded-2xl bg-gradient-to-r from-pink-500/20 via-purple-500/20 to-amber-500/20 border border-pink-400/40">
+                    <h3 data-editable data-key="wishRevealTitle" class="font-script text-3xl sm:text-4xl text-amber-200 mb-2">
+                        🎉 Điều Ước Của Em Nhất Định Thành Sự Thật! 🎉
+                    </h3>
+                    <p data-editable data-key="wishRevealText" class="text-white/95 text-sm sm:text-base leading-relaxed">
+                        Và anh sẽ luôn ở đây, cố gắng hết mình để biến mọi ước mơ của em thành hiện thực. Yêu em nhiều hơn tất cả những vì sao trên bầu trời đêm nay! ❤️
+                    </p>
+                </div>
+
+                <!-- Các nút tương tác thổi nến -->
+                <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+                    <button id="blowCandleBtn" onclick="blowOutCandles()" class="px-7 py-3.5 rounded-full font-bold text-white bg-gradient-to-r from-pink-500 to-amber-500 hover:from-pink-400 hover:to-amber-400 shadow-[0_0_25px_rgba(255,107,157,0.5)] hover:scale-105 active:scale-95 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-wind"></i>
+                        <span>Thổi Nến & Ước Nguyện</span>
+                    </button>
+
+                    <button id="micBlowBtn" onclick="enableMicBlow()" class="px-5 py-3.5 rounded-full font-semibold text-pink-200 glass-card hover:bg-white/15 transition-all flex items-center gap-2 text-sm">
+                        <i class="fa-solid fa-microphone"></i>
+                        <span id="micBtnText">Thổi bằng Micro thật</span>
+                    </button>
+
+                    <button id="relightBtn" onclick="relightCandles()" class="hidden px-5 py-3.5 rounded-full font-semibold text-amber-200 glass-card hover:bg-white/15 transition-all flex items-center gap-2 text-sm">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Thắp lại nến</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. THƯ TAY (TYPEWRITER) & PHIẾU QUÀ TẶNG TÌNH YÊU (LOVE COUPONS) -->
+        <section class="py-20 px-4 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            
+            <!-- Cột Trái: Thư Tay Lãng Mạn -->
+            <div class="lg:col-span-6 glass-card rounded-3xl p-7 sm:p-10 relative border border-roseGold/30">
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-pink-500/20 flex items-center justify-center text-pink-400">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h3 data-editable data-key="letterHeading" class="font-serif text-xl sm:text-2xl font-bold text-roseGold">Bức Thư Gửi Em</h3>
+                            <p class="text-xs text-pink-200/60">Viết bằng tất cả chân thành của anh</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="openCustomizerModal('text')" title="Sửa nội dung thư" class="text-xs px-3 py-1.5 rounded-full bg-pink-500/20 hover:bg-pink-500/40 text-pink-200 transition">
+                            <i class="fa-solid fa-pen"></i> Sửa thư
+                        </button>
+                        <button onclick="startTypewriter(true)" class="text-xs px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-pink-200 transition">
+                            <i class="fa-solid fa-rotate-right"></i> Chạy lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="loveLetterContainer" data-editable data-key="letterContent" class="min-h-[260px] text-pink-50/95 text-base sm:text-lg leading-relaxed font-sans whitespace-pre-line"></div>
+
+                <div class="mt-8 pt-4 border-t border-white/10 flex justify-between items-end">
+                    <span class="text-xs text-pink-200/50">Mãi yêu em ❤️</span>
+                    <div class="text-right">
+                        <p class="text-xs text-pink-200/70">Người thương em nhất,</p>
+                        <p data-editable data-key="senderName" class="font-script text-2xl text-roseGold font-bold mt-1">Anh Của Em</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột Phải: Bộ Phiếu Quà Tặng Tình Yêu -->
+            <div class="lg:col-span-6">
+                <div class="mb-6">
+                    <span class="text-amber-300 text-xs font-bold uppercase tracking-widest">VIP Birthday Privileges</span>
+                    <h3 data-editable data-key="vouchersHeading" class="font-serif text-2xl sm:text-4xl font-bold text-white mt-1">
+                        Đặc Quyền Sinh Nhật Của Em
+                    </h3>
+                    <p data-editable data-key="vouchersSubheading" class="text-pink-100/75 text-sm mt-2">
+                        Bấm vào từng tấm vé bên dưới để kích hoạt quà tặng nhé! Có hiệu lực vô thời hạn 💖
+                    </p>
+                </div>
+
+                <div id="vouchersGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center pt-10 px-4 text-pink-200/60 text-sm">
+            <p>Được tạo nên bằng tất cả tình yêu dành cho <span data-bind="recipientName" class="text-pink-300 font-semibold">Công Chúa Nhỏ</span> ✨</p>
+        </footer>
+    </main>
+
+    <!-- =========================================================================
+         THÔNG BÁO NỔI (TOAST MESSAGE)
+    ========================================================================== -->
+    <div id="toastNotification" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-full glass-gold text-white font-semibold text-sm shadow-2xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2.5 text-center max-w-[90vw]">
+        <i class="fa-solid fa-heart text-pink-400"></i>
+        <span id="toastText">Thông báo</span>
+    </div>
+
+    <!-- Input file ẩn để tải ảnh nhanh cho từng khung -->
+    <input type="file" id="singlePhotoInput" accept="image/*" class="hidden" onchange="handleSinglePhotoSelected(event)">
+
+    <!-- =========================================================================
+         STUDIO TÙY CHỈNH ĐẦY ĐỦ 4 TAB: CHỮ & THƯ | HÌNH ẢNH | ÂM NHẠC | XUẤT FILE
+    ========================================================================== -->
+    <div id="customizerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-3 sm:p-5 overflow-y-auto">
+        <div class="glass-card bg-[#160b28] border border-pink-400/30 rounded-3xl w-full max-w-3xl max-h-[92vh] flex flex-col overflow-hidden my-auto shadow-2xl">
+            
+            <!-- Header Modal -->
+            <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 shrink-0">
+                <div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-roseGold">✨ Studio Tùy Chỉnh Quà Sinh Nhật</h3>
+                    <p class="text-xs text-pink-200/70">Chỉnh sửa chữ, thay ảnh, đổi nhạc nền & tải file HTML hoàn chỉnh</p>
+                </div>
+                <button onclick="closeCustomizerModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-pink-500/40 flex items-center justify-center text-white transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Thanh Tabs -->
+            <div class="flex border-b border-white/10 bg-black/20 px-4 pt-2 gap-1 sm:gap-2 overflow-x-auto shrink-0">
+                <button onclick="switchModalTab('text')" id="tabBtn-text" class="modal-tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold transition border-b-2 border-pink-500 text-white bg-white/10 whitespace-nowrap">
+                    <i class="fa-solid fa-pen-nib mr-1.5 text-pink-400"></i>1. Sửa Chữ & Thư
+                </button>
+                <button onclick="switchModalTab('photos')" id="tabBtn-photos" class="modal-tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold transition border-b-2 border-transparent text-pink-200/70 hover:text-white whitespace-nowrap">
+                    <i class="fa-solid fa-images mr-1.5 text-amber-300"></i>2. Hình Ảnh (6 Khung)
+                </button>
+                <button onclick="switchModalTab('music')" id="tabBtn-music" class="modal-tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold transition border-b-2 border-transparent text-pink-200/70 hover:text-white whitespace-nowrap">
+                    <i class="fa-solid fa-music mr-1.5 text-purple-300"></i>3. Đổi Nhạc Nền
+                </button>
+                <button onclick="switchModalTab('export')" id="tabBtn-export" class="modal-tab-btn px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold transition border-b-2 border-transparent text-pink-200/70 hover:text-white whitespace-nowrap">
+                    <i class="fa-solid fa-download mr-1.5 text-emerald-300"></i>4. Xuất File Gửi Ny
+                </button>
+            </div>
+
+            <!-- Nội dung các Tab -->
+            <div class="p-6 overflow-y-auto flex-1 space-y-6 text-sm">
+                
+                <!-- TAB 1: SỬA CHỮ & THƯ -->
+                <div id="tabPanel-text" class="modal-tab-panel space-y-5">
+                    <div class="p-3.5 rounded-xl bg-amber-400/10 border border-amber-400/30 text-amber-200 text-xs flex items-center justify-between gap-3">
+                        <span>💡 Mẹo: Bạn cũng có thể bấm nút <strong>"Sửa chữ trực tiếp"</strong> trên thanh công cụ để bấm thẳng vào bất kỳ dòng chữ nào trên web và sửa!</span>
+                        <button onclick="closeCustomizerModal(); toggleLiveEditMode();" class="px-3 py-1.5 rounded-lg bg-amber-400 text-black font-bold shrink-0">Bật ngay</button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-pink-200 font-semibold mb-1">Tên / Biệt danh người yêu:</label>
+                            <input type="text" id="field-recipientName" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400">
+                        </div>
+                        <div>
+                            <label class="block text-pink-200 font-semibold mb-1">Tên / Chữ ký của bạn:</label>
+                            <input type="text" id="field-senderName" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-pink-200 font-semibold mb-1">Dòng tiêu đề nhỏ trên cùng:</label>
+                            <input type="text" id="field-dateBadge" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400">
+                        </div>
+                        <div>
+                            <label class="block text-pink-200 font-semibold mb-1">Con số ngày yêu nhau:</label>
+                            <input type="text" id="field-stat1Val" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-pink-200 font-semibold mb-1">Lời chúc mở đầu (Hero Subtitle):</label>
+                        <textarea id="field-heroSubtitle" rows="2" class="w-full px-3.5 py-2 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-pink-200 font-semibold mb-1">Nội dung Bức Thư Tay (hiệu ứng đánh máy):</label>
+                        <textarea id="field-letterContent" rows="5" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400"></textarea>
+                    </div>
+
+                    <div class="pt-3 border-t border-white/10">
+                        <h4 class="font-bold text-roseGold mb-3">Chỉnh sửa chú thích 6 tấm ảnh kỷ niệm:</h4>
+                        <div id="modalPolaroidTextFields" class="space-y-3"></div>
+                    </div>
+
+                    <div class="pt-3 border-t border-white/10">
+                        <h4 class="font-bold text-amber-300 mb-3">Chỉnh sửa 4 Phiếu Quà Tặng (Vouchers):</h4>
+                        <div id="modalVoucherTextFields" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: HÌNH ẢNH -->
+                <div id="tabPanel-photos" class="modal-tab-panel hidden space-y-4">
+                    <p class="text-pink-100/80 text-xs">Chọn ảnh trực tiếp từ máy tính/điện thoại hoặc dán đường dẫn (URL) ảnh của hai bạn:</p>
+                    <div id="modalPhotoSlots" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+                </div>
+
+                <!-- TAB 3: ĐỔI NHẠC NỀN -->
+                <div id="tabPanel-music" class="modal-tab-panel hidden space-y-6">
+                    <!-- Phần A: Chọn giai điệu Piano / Hộp nhạc có sẵn -->
+                    <div>
+                        <h4 class="font-bold text-roseGold text-base mb-2">🎹 Cách 1: Chọn giai điệu Piano / Hộp nhạc có sẵn</h4>
+                        <p class="text-xs text-pink-200/70 mb-3">Chạy mượt mà trên mọi thiết bị mà không cần mạng hay file ngoài:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="presetTracksList">
+                            <!-- Render tự động -->
+                        </div>
+                    </div>
+
+                    <!-- Phần B: Tải file MP3 từ máy hoặc dán link nhạc -->
+                    <div class="pt-5 border-t border-white/10 space-y-4">
+                        <h4 class="font-bold text-amber-300 text-base">🎧 Cách 2: Dùng bài hát MP3 riêng của hai bạn</h4>
+                        
+                        <div class="glass-card p-4 rounded-2xl space-y-3">
+                            <label class="block text-pink-200 font-semibold text-xs">Tải file nhạc từ máy tính / điện thoại (.mp3, .m4a, .wav):</label>
+                            <div class="flex flex-wrap items-center gap-3">
+                                <label class="cursor-pointer px-4 py-2.5 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 text-white font-bold text-xs hover:opacity-90 transition flex items-center gap-2">
+                                    <i class="fa-solid fa-folder-open"></i>
+                                    <span>Chọn file nhạc trên máy</span>
+                                    <input type="file" id="audioFileInput" accept="audio/*" class="hidden" onchange="handleAudioFileUpload(event)">
+                                </label>
+                                <span id="uploadedAudioFileName" class="text-xs text-emerald-300 font-medium">Chưa chọn file nào</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card p-4 rounded-2xl space-y-2">
+                            <label class="block text-pink-200 font-semibold text-xs">Hoặc dán link file nhạc trực tiếp (URL .mp3):</label>
+                            <div class="flex gap-2">
+                                <input type="url" id="customAudioUrlInput" placeholder="https://example.com/bai-hat-cua-chung-ta.mp3" class="flex-1 px-3.5 py-2 rounded-xl bg-white/10 border border-white/20 text-white text-xs focus:outline-none focus:border-pink-400">
+                                <button type="button" onclick="applyCustomAudioUrl()" class="px-4 py-2 rounded-xl bg-amber-400 text-black font-bold text-xs hover:bg-amber-300 transition">Áp dụng</button>
+                            </div>
+                        </div>
+
+                        <!-- Điều chỉnh âm lượng -->
+                        <div class="flex items-center gap-4 px-2">
+                            <i class="fa-solid fa-volume-low text-pink-300"></i>
+                            <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.7" oninput="updateVolume(this.value)" class="flex-1 accent-pink-500">
+                            <i class="fa-solid fa-volume-high text-pink-300"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: XUẤT FILE HTML ĐỂ GỬI NGƯỜI YÊU -->
+                <div id="tabPanel-export" class="modal-tab-panel hidden space-y-5">
+                    <div class="p-5 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-teal-600/20 border border-emerald-400/40 space-y-3">
+                        <h4 class="font-serif text-xl font-bold text-emerald-300">🎁 Đóng gói thành file HTML hoàn chỉnh</h4>
+                        <p class="text-xs sm:text-sm text-pink-100/90 leading-relaxed">
+                            Mọi chỉnh sửa của bạn hiện tại được lưu tự động trên trình duyệt này. Khi bấm nút bên dưới, hệ thống sẽ <strong>nhúng toàn bộ chữ mới, ảnh bạn đã tải lên và cấu hình nhạc</strong> vào một file <code>.html</code> duy nhất!
+                        </p>
+                        <ul class="text-xs text-pink-100/80 list-disc pl-5 space-y-1">
+                            <li>Bạn có thể gửi trực tiếp file này qua Zalo / Messenger / Email cho người yêu mở lên xem.</li>
+                            <li>Hoặc upload lên <strong>GitHub Pages / Netlify / Vercel</strong> để có đường link web tặng người yêu siêu xịn!</li>
+                        </ul>
+                        <div class="pt-2">
+                            <button onclick="exportStandaloneHTML()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-file-arrow-down text-lg"></i>
+                                <span>Tải Về File HTML Đã Chỉnh Sửa</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl glass-card flex items-center justify-between">
+                        <div>
+                            <h5 class="font-bold text-rose-300 text-xs">Khôi phục về bản gốc ban đầu</h5>
+                            <p class="text-[11px] text-pink-200/60">Xóa toàn bộ chỉnh sửa tạm thời và quay về mẫu mặc định</p>
+                        </div>
+                        <button onclick="resetAllData()" class="px-3.5 py-2 rounded-xl bg-rose-500/20 hover:bg-rose-500/40 text-rose-200 text-xs font-bold transition">
+                            Reset mặc định
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Modal -->
+            <div class="flex items-center justify-between px-6 py-4 border-t border-white/10 bg-black/30 shrink-0">
+                <button onclick="closeCustomizerModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-pink-200 hover:bg-white/10 transition">Đóng</button>
+                <button onclick="saveModalFormChanges()" class="px-6 py-2.5 rounded-xl font-bold text-white bg-gradient-to-r from-pink-500 to-amber-500 hover:opacity-90 shadow-lg transition text-xs sm:text-sm">
+                    Lưu Thay Đổi ✨
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         JAVASCRIPT XỬ LÝ TOÀN BỘ TÍNH NĂNG
+    ========================================================================== -->
+    <script>
+        /* =====================================================================
+           1. DỮ LIỆU CẤU HÌNH MẶC ĐỊNH (SẼ ĐƯỢC CẬP NHẬT KHI XUẤT FILE HTML)
+        ===================================================================== */
+        const EMBEDDED_STATE = {
+            texts: {
+                recipientName: "Công Chúa Nhỏ",
+                senderName: "Anh Của Em",
+                dateBadge: "Chúc Mừng Ngày Đặc Biệt Nhất Năm ✨",
+                heroGreeting: "Happy Birthday,",
+                heroSubtitle: "Cảm ơn em đã đến bên đời anh, mang theo ánh nắng ấm áp và những nụ cười ngọt ngào nhất. Chúc cô gái của anh tuổi mới luôn xinh đẹp, rạng rỡ, bình yên và mãi hạnh phúc trong vòng tay anh!",
+                stat1Val: "365+",
+                stat1Label: "Ngày bên nhau",
+                stat2Val: "∞",
+                stat2Label: "Nụ cười trao nhau",
+                stat3Val: "100%",
+                stat3Label: "Trái tim thuộc về em",
+                stat4Val: "1",
+                stat4Label: "Tình yêu duy nhất",
+                galleryTag: "Our Sweet Memories",
+                galleryHeading: "Những Khoảnh Khắc Đẹp Nhất",
+                gallerySubheading: "Chạm vào từng tấm ảnh để lật mặt sau và đọc những dòng tâm sự anh viết riêng cho từng kỷ niệm nhé! 💌",
+                cakeTitle: "Nhắm Mắt Lại & Ước Một Điều Nhé!",
+                cakeSubtitle: "Hãy nghĩ về điều ước đẹp nhất cho tuổi mới, sau đó bấm nút \"Thổi Nến & Ước Nguyện\" (hoặc bật micro và thổi nhẹ vào điện thoại/máy tính)!",
+                wishRevealTitle: "🎉 Điều Ước Của Em Nhất Định Thành Sự Thật! 🎉",
+                wishRevealText: "Và anh sẽ luôn ở đây, cố gắng hết mình để biến mọi ước mơ của em thành hiện thực. Yêu em nhiều hơn tất cả những vì sao trên bầu trời đêm nay! ❤️",
+                letterHeading: "Bức Thư Gửi Em",
+                letterContent: "Gửi người con gái anh thương nhất,\n\nHôm nay là một ngày vô cùng đặc biệt – ngày mà thiên thần nhỏ của anh ra đời. Anh muốn cảm ơn cuộc đời vì đã cho anh cơ hội được gặp em, được nắm tay em và cùng em đi qua những tháng ngày rực rỡ nhất.\n\nBước sang tuổi mới, anh không mong gì hơn ngoài việc em luôn khỏe mạnh, bình an, luôn giữ được nụ cười tỏa nắng trên môi và mãi hạnh phúc khi có anh ở bên.\n\nChúc mừng sinh nhật em, tình yêu của anh! ❤️",
+                vouchersHeading: "Đặc Quyền Sinh Nhật Của Em",
+                vouchersSubheading: "Bấm vào từng tấm vé bên dưới để kích hoạt quà tặng nhé! Có hiệu lực vô thời hạn 💖"
+            },
+            polaroids: [
+                {
+                    img: "https://placehold.co/600x700/ffe4e6/be185d?text=Anh+1+%E2%9D%A4%EF%B8%8F+Bam+Doi+Anh",
+                    title: "Ngày Đầu Gặp Gỡ",
+                    date: "Khoảnh khắc định mệnh ✨",
+                    note: "Khoảnh khắc đầu tiên nhìn thấy nụ cười của em, anh đã biết thế giới của mình từ nay sẽ chỉ xoay quanh một người duy nhất."
+                },
+                {
+                    img: "https://placehold.co/600x700/f3e8ff/7e22ce?text=Anh+2+%E2%9C%A8+Nu+Cuoi+Cua+Em",
+                    title: "Nụ Cười Tỏa Nắng",
+                    date: "Điều anh yêu nhất 🌸",
+                    note: "Dù ngày hôm đó có mệt mỏi đến đâu, chỉ cần nhìn thấy em cười rạng rỡ như thế này là mọi muộn phiền trong anh đều tan biến hết."
+                },
+                {
+                    img: "https://placehold.co/600x700/fef3c7/b45309?text=Anh+3+%F0%9F%8C%9F+Chuyen+Di+Cung+Nhau",
+                    title: "Những Chuyến Đi",
+                    date: "Cùng em đi khắp thế gian ✈️",
+                    note: "Đi đâu không quan trọng, quan trọng là người ngồi sau xe và nắm tay anh trên mọi cung đường luôn là em."
+                },
+                {
+                    img: "https://placehold.co/600x700/ffe4e6/e11d48?text=Anh+4+%F0%9F%92%95+Khoanh+Khac+Binh+Yen",
+                    title: "Bình Yên Bên Em",
+                    date: "Những ngày dịu dàng ☕",
+                    note: "Hạnh phúc hóa ra giản đơn lắm, chỉ là những buổi chiều cùng nhau ăn món ngon, kể nhau nghe chuyện vụn vặt mỗi ngày."
+                },
+                {
+                    img: "https://placehold.co/600x700/e0e7ff/4338ca?text=Anh+5+%F0%9F%8C%99+Em+Xinh+Dep+Nhat",
+                    title: "Cô Gái Tuyệt Vời",
+                    date: "Tự hào về em 💖",
+                    note: "Trong mắt anh, em luôn là cô gái xinh đẹp, ấm áp và đáng trân trọng nhất. Anh luôn tự hào khi được ở bên cạnh em."
+                },
+                {
+                    img: "https://placehold.co/600x700/fce7f3/db2777?text=Anh+6+%F0%9F%92%8D+Tuong+Lai+Cua+Chung+Ta",
+                    title: "Mãi Về Sau",
+                    date: "Nhiều mùa sinh nhật nữa 🎂",
+                    note: "Chúc mừng sinh nhật em! Mong rằng 10 năm, 20 năm hay 50 năm nữa, người thổi nến cùng em mỗi năm vẫn sẽ luôn là anh."
+                }
+            ],
+            vouchers: [
+                { icon: "🍽️", tag: "VOUCHER #01", title: "1 Bữa Ăn Ngon Tự Chọn", desc: "Em chỉ cần chọn món hoặc nhà hàng bất kỳ, mọi thứ còn lại để anh lo!" },
+                { icon: "🎡", tag: "VOUCHER #02", title: "1 Buổi Hẹn Hò Trọn Ngày", desc: "Xem phim, dạo phố, chụp ảnh sống ảo cả ngày không than mệt." },
+                { icon: "🪄", tag: "VOUCHER #03", title: "1 Điều Ước Bất Kỳ", desc: "Quyền năng tối thượng: Em yêu cầu bất cứ điều gì anh cũng đồng ý!" },
+                { icon: "🫂", tag: "VOUCHER #04", title: "Ôm Thật Chặt & Chiều Chuộng", desc: "Miễn mọi giận dỗi, nhận ngay cái ôm ấm áp và trà sữa yêu thích." }
+            ],
+            music: {
+                mode: "preset", // "preset" hoặc "custom"
+                presetId: "happy_birthday",
+                customTitle: "Bài hát của chúng mình",
+                customSrc: "", // dataURL hoặc URL mp3
+                volume: 0.7
+            }
+        };
+
+        let appState = JSON.parse(JSON.stringify(EMBEDDED_STATE));
+        let isLiveEditMode = false;
+        let currentUploadingSlot = 0;
+
+        /* =====================================================================
+           2. KHỞI TẠO & ĐỒNG BỘ GIAO DIỆN
+        ===================================================================== */
+        window.onload = function() {
+            loadStateFromStorage();
+            renderAll();
+            initStarryBackground();
+            initFireworksCanvas();
+            setupLiveEditableListeners();
+        };
+
+        function loadStateFromStorage() {
+            try {
+                const saved = localStorage.getItem('romantic_bday_state_v2');
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    appState.texts = { ...EMBEDDED_STATE.texts, ...(parsed.texts || {}) };
+                    if (parsed.polaroids) appState.polaroids = parsed.polaroids;
+                    if (parsed.vouchers) appState.vouchers = parsed.vouchers;
+                    if (parsed.music) appState.music = { ...EMBEDDED_STATE.music, ...parsed.music };
+                }
+            } catch (e) {
+                console.warn("Lỗi đọc localStorage:", e);
+            }
+        }
+
+        function saveStateToStorage() {
+            try {
+                localStorage.setItem('romantic_bday_state_v2', JSON.stringify(appState));
+                const status = document.getElementById('saveStatusText');
+                if (status) status.textContent = "Đã lưu tự động ✓";
+            } catch (e) {
+                const status = document.getElementById('saveStatusText');
+                if (status) status.textContent = "Đã cập nhật (Hãy xuất file HTML để lưu vĩnh viễn)";
+            }
+        }
+
+        function renderAll() {
+            // Render các thẻ có data-key
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (appState.texts[key] !== undefined) {
+                    el.textContent = appState.texts[key];
+                }
+            });
+
+            // Render các thẻ bind tên người yêu
+            document.querySelectorAll('[data-bind="recipientName"]').forEach(el => {
+                el.textContent = appState.texts.recipientName;
+            });
+
+            renderPolaroids();
+            renderVouchers();
+            syncMusicPlayerState();
+        }
+
+        function renderPolaroids() {
+            const grid = document.getElementById('polaroidGrid');
+            grid.innerHTML = '';
+            appState.polaroids.forEach((item, idx) => {
+                const cardWrapper = document.createElement('div');
+                cardWrapper.className = 'polaroid-scene';
+                cardWrapper.innerHTML = `
+                    <div class="polaroid-card" onclick="handlePolaroidClick(event, this)">
+                        <div class="polaroid-face polaroid-front">
+                            <div class="relative w-full h-72 rounded-xl overflow-hidden bg-pink-100 group">
+                                <img src="${item.img}" alt="Kỷ niệm ${idx + 1}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                <button type="button" onclick="event.stopPropagation(); triggerSinglePhotoUpload(${idx})" class="absolute bottom-2.5 right-2.5 bg-black/65 hover:bg-pink-600 text-white text-xs px-3 py-1.5 rounded-full backdrop-blur-md transition-all flex items-center gap-1.5">
+                                    <i class="fa-solid fa-camera"></i> Đổi ảnh
+                                </button>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between px-1 gap-2">
+                                <div class="min-w-0 flex-1">
+                                    <h3 data-editable data-polaroid-idx="${idx}" data-polaroid-field="title" class="font-script text-2xl font-bold text-gray-800 truncate">${escapeHtml(item.title)}</h3>
+                                    <p data-editable data-polaroid-idx="${idx}" data-polaroid-field="date" class="text-xs text-gray-500 font-semibold truncate">${escapeHtml(item.date)}</p>
+                                </div>
+                                <span class="text-pink-500 text-xs font-bold flex items-center gap-1 shrink-0">
+                                    Lật thẻ <i class="fa-solid fa-rotate"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="polaroid-face polaroid-back">
+                            <i class="fa-solid fa-heart text-3xl text-pink-400 mb-4 animate-pulse"></i>
+                            <h4 class="font-serif text-xl font-bold text-roseGold mb-3">${escapeHtml(item.title)}</h4>
+                            <p data-editable data-polaroid-idx="${idx}" data-polaroid-field="note" class="text-pink-100/90 text-sm sm:text-base leading-relaxed italic">
+                                "${escapeHtml(item.note)}"
+                            </p>
+                            <span class="mt-6 text-xs text-pink-300/60">(Chạm vùng trống để lật lại)</span>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(cardWrapper);
+            });
+            applyEditableAttributes();
+        }
+
+        function handlePolaroidClick(event, cardEl) {
+            // Nếu đang ở chế độ sửa chữ và bấm vào vùng chữ editable thì không lật thẻ
+            if (isLiveEditMode && event.target.hasAttribute('data-editable')) {
+                return;
+            }
+            cardEl.classList.toggle('is-flipped');
+        }
+
+        function renderVouchers() {
+            const grid = document.getElementById('vouchersGrid');
+            grid.innerHTML = '';
+            const gradients = [
+                'from-pink-500/20 to-purple-600/20 border-pink-400/50',
+                'from-amber-500/20 to-rose-600/20 border-amber-400/50',
+                'from-purple-500/20 to-indigo-600/20 border-purple-400/50',
+                'from-rose-500/20 to-pink-600/20 border-rose-400/50'
+            ];
+            appState.vouchers.forEach((v, idx) => {
+                const card = document.createElement('div');
+                card.className = `coupon-card relative cursor-pointer rounded-2xl p-5 bg-gradient-to-br ${gradients[idx % gradients.length]} border border-dashed hover:scale-[1.02] transition-all overflow-hidden`;
+                card.onclick = function(e) {
+                    if (isLiveEditMode && e.target.hasAttribute('data-editable')) return;
+                    redeemCoupon(this, v.title);
+                };
+                card.innerHTML = `
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="text-2xl">${v.icon}</span>
+                        <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white/15 text-pink-100">${escapeHtml(v.tag)}</span>
+                    </div>
+                    <h4 data-editable data-voucher-idx="${idx}" data-voucher-field="title" class="font-bold text-lg text-white mb-1">${escapeHtml(v.title)}</h4>
+                    <p data-editable data-voucher-idx="${idx}" data-voucher-field="desc" class="text-xs text-pink-100/80">${escapeHtml(v.desc)}</p>
+                    <div class="coupon-stamp absolute inset-0 flex items-center justify-center pointer-events-none">
+                        <span class="px-4 py-1 border-4 border-emerald-400 text-emerald-300 font-extrabold text-xl rounded-lg bg-black/65">ĐÃ NHẬN ✓</span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            applyEditableAttributes();
+        }
+
+        /* =====================================================================
+           3. CHẾ ĐỘ SỬA CHỮ TRỰC TIẾP TRÊN TRANG WEB (LIVE EDIT MODE)
+        ===================================================================== */
+        function toggleLiveEditMode() {
+            isLiveEditMode = !isLiveEditMode;
+            const body = document.body;
+            const btn = document.getElementById('liveEditToggleBtn');
+            const label = document.getElementById('liveEditBtnLabel');
+            const banner = document.getElementById('liveEditBanner');
+
+            if (isLiveEditMode) {
+                // Dừng hiệu ứng máy đánh chữ để hiện toàn bộ thư tay cho người dùng sửa
+                clearTimeout(typewriterTimer);
+                document.getElementById('loveLetterContainer').textContent = appState.texts.letterContent;
+
+                body.classList.add('live-edit-active');
+                banner.classList.remove('hidden');
+                label.textContent = "Đang sửa chữ (Xong)";
+                btn.classList.add('bg-amber-400', 'text-black');
+                btn.classList.remove('text-amber-200');
+                showToast("✏️ Đã bật sửa chữ trực tiếp! Hãy bấm vào bất kỳ chữ nào để gõ.");
+            } else {
+                body.classList.remove('live-edit-active');
+                banner.classList.add('hidden');
+                label.textContent = "Sửa chữ trực tiếp";
+                btn.classList.remove('bg-amber-400', 'text-black');
+                btn.classList.add('text-amber-200');
+                saveStateToStorage();
+                showToast("✅ Đã lưu toàn bộ nội dung chữ vừa chỉnh sửa!");
+            }
+            applyEditableAttributes();
+        }
+
+        function applyEditableAttributes() {
+            document.querySelectorAll('[data-editable]').forEach(el => {
+                el.setAttribute('contenteditable', isLiveEditMode ? 'true' : 'false');
+            });
+        }
+
+        function setupLiveEditableListeners() {
+            document.addEventListener('input', function(e) {
+                const target = e.target;
+                if (!target.hasAttribute('data-editable')) return;
+
+                // 1. Chữ chung theo data-key
+                const key = target.getAttribute('data-key');
+                if (key) {
+                    appState.texts[key] = target.innerText;
+                    if (key === 'recipientName') {
+                        document.querySelectorAll('[data-bind="recipientName"]').forEach(b => b.textContent = target.innerText);
+                    }
+                }
+
+                // 2. Chữ trên thẻ Polaroid
+                const pIdx = target.getAttribute('data-polaroid-idx');
+                const pField = target.getAttribute('data-polaroid-field');
+                if (pIdx !== null && pField) {
+                    let val = target.innerText;
+                    if (pField === 'note') val = val.replace(/^"|"$/g, '');
+                    appState.polaroids[Number(pIdx)][pField] = val;
+                }
+
+                // 3. Chữ trên Phiếu quà tặng
+                const vIdx = target.getAttribute('data-voucher-idx');
+                const vField = target.getAttribute('data-voucher-field');
+                if (vIdx !== null && vField) {
+                    appState.vouchers[Number(vIdx)][vField] = target.innerText;
+                }
+
+                saveStateToStorage();
+            });
+        }
+
+        /* =====================================================================
+           4. HỆ THỐNG ÂM NHẠC ĐA NĂNG (4 GIAI ĐIỆU PIANO CÓ SẴN + UPLOAD MP3)
+        ===================================================================== */
+        const PRESET_TRACKS = [
+            {
+                id: "happy_birthday",
+                title: "Happy Birthday (Hộp nhạc ấm áp)",
+                subtitle: "Giai điệu mừng sinh nhật ngọt ngào",
+                tempo: 1.0,
+                notes: [
+                    { f: 261.63, d: 350 }, { f: 261.63, d: 200 }, { f: 293.66, d: 550 }, { f: 261.63, d: 550 }, { f: 349.23, d: 550 }, { f: 329.63, d: 1000 },
+                    { f: 261.63, d: 350 }, { f: 261.63, d: 200 }, { f: 293.66, d: 550 }, { f: 261.63, d: 550 }, { f: 392.00, d: 550 }, { f: 349.23, d: 1000 },
+                    { f: 261.63, d: 350 }, { f: 261.63, d: 200 }, { f: 523.25, d: 550 }, { f: 440.00, d: 550 }, { f: 349.23, d: 550 }, { f: 329.63, d: 550 }, { f: 293.66, d: 1000 },
+                    { f: 466.16, d: 350 }, { f: 466.16, d: 200 }, { f: 440.00, d: 550 }, { f: 349.23, d: 550 }, { f: 392.00, d: 550 }, { f: 349.23, d: 1200 }
+                ]
+            },
+            {
+                id: "noi_nay_co_anh",
+                title: "Nơi Này Có Anh (Piano lãng mạn)",
+                subtitle: "Giai điệu tình yêu dịu dàng",
+                tempo: 1.0,
+                notes: [
+                    { f: 329.63, d: 400 }, { f: 392.00, d: 400 }, { f: 440.00, d: 600 }, { f: 392.00, d: 400 }, { f: 329.63, d: 600 },
+                    { f: 293.66, d: 400 }, { f: 329.63, d: 400 }, { f: 392.00, d: 800 },
+                    { f: 329.63, d: 400 }, { f: 392.00, d: 400 }, { f: 523.25, d: 600 }, { f: 493.88, d: 400 }, { f: 440.00, d: 600 },
+                    { f: 392.00, d: 400 }, { f: 440.00, d: 400 }, { f: 392.00, d: 900 }
+                ]
+            },
+            {
+                id: "canon_in_d",
+                title: "Canon in D (Bản giao hưởng tình yêu)",
+                subtitle: "Cổ điển, sang trọng & sâu lắng",
+                tempo: 1.0,
+                notes: [
+                    { f: 587.33, d: 650 }, { f: 440.00, d: 650 }, { f: 493.88, d: 650 }, { f: 369.99, d: 650 },
+                    { f: 392.00, d: 650 }, { f: 293.66, d: 650 }, { f: 392.00, d: 650 }, { f: 440.00, d: 650 },
+                    { f: 587.33, d: 320 }, { f: 523.25, d: 320 }, { f: 587.33, d: 320 }, { f: 440.00, d: 320 },
+                    { f: 493.88, d: 320 }, { f: 392.00, d: 320 }, { f: 440.00, d: 650 }, { f: 587.33, d: 800 }
+                ]
+            },
+            {
+                id: "a_thousand_years",
+                title: "A Thousand Years (Piano nhẹ nhàng)",
+                subtitle: "Yêu em ngàn năm không đổi",
+                tempo: 1.0,
+                notes: [
+                    { f: 349.23, d: 600 }, { f: 392.00, d: 300 }, { f: 440.00, d: 900 },
+                    { f: 392.00, d: 300 }, { f: 349.23, d: 600 }, { f: 293.66, d: 900 },
+                    { f: 261.63, d: 600 }, { f: 349.23, d: 600 }, { f: 440.00, d: 600 }, { f: 392.00, d: 1100 }
+                ]
+            }
+        ];
+
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let melodyTimeout = null;
+        const customAudioEl = document.getElementById('customAudioPlayer');
+
+        function syncMusicPlayerState() {
+            const titleEl = document.getElementById('currentTrackTitle');
+            const subEl = document.getElementById('currentTrackSubtitle');
+            customAudioEl.volume = appState.music.volume ?? 0.7;
+
+            if (appState.music.mode === 'custom' && appState.music.customSrc) {
+                titleEl.textContent = appState.music.customTitle || "Nhạc riêng của hai bạn";
+                subEl.textContent = "Nhạc MP3 tùy chỉnh 🎧";
+                if (customAudioEl.src !== appState.music.customSrc) {
+                    customAudioEl.src = appState.music.customSrc;
+                }
+            } else {
+                const track = PRESET_TRACKS.find(t => t.id === appState.music.presetId) || PRESET_TRACKS[0];
+                titleEl.textContent = track.title;
+                subEl.textContent = track.subtitle;
+            }
+            updateMusicUI();
+        }
+
+        function playSynthNote(freq, duration) {
+            if (!audioCtx) return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+            const vol = (appState.music.volume ?? 0.7) * 0.22;
+            gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(Math.max(0.01, vol), audioCtx.currentTime + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration / 1000);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start();
+            osc.stop(audioCtx.currentTime + duration / 1000);
+        }
+
+        function playPresetLoop(index = 0) {
+            if (!isMusicPlaying || appState.music.mode !== 'preset') return;
+            const track = PRESET_TRACKS.find(t => t.id === appState.music.presetId) || PRESET_TRACKS[0];
+            const note = track.notes[index];
+            playSynthNote(note.f, note.d * 1.15);
+
+            const nextIndex = (index + 1) % track.notes.length;
+            const pause = nextIndex === 0 ? 1300 : note.d + 50;
+            melodyTimeout = setTimeout(() => playPresetLoop(nextIndex), pause);
+        }
+
+        function playMusic() {
+            stopMusic(false); // Dừng luồng cũ trước khi phát mới
+            isMusicPlaying = true;
+            updateMusicUI();
+
+            if (appState.music.mode === 'custom' && appState.music.customSrc) {
+                customAudioEl.volume = appState.music.volume ?? 0.7;
+                customAudioEl.play().catch(err => {
+                    console.warn("Không thể phát audio tùy chỉnh, chuyển về piano:", err);
+                    appState.music.mode = 'preset';
+                    syncMusicPlayerState();
+                    playMusic();
+                });
+            } else {
+                try {
+                    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                    if (audioCtx.state === 'suspended') audioCtx.resume();
+                    playPresetLoop(0);
+                } catch (e) {
+                    console.warn("Lỗi Web Audio:", e);
+                }
+            }
+        }
+
+        function stopMusic(updateUI = true) {
+            isMusicPlaying = false;
+            clearTimeout(melodyTimeout);
+            customAudioEl.pause();
+            if (updateUI) updateMusicUI();
+        }
+
+        function toggleMusic() {
+            if (isMusicPlaying) stopMusic();
+            else playMusic();
+        }
+
+        function updateMusicUI() {
+            const icon = document.getElementById('miniPlayIcon');
+            const eq = document.getElementById('eqContainer');
+            if (isMusicPlaying) {
+                icon.className = 'fa-solid fa-pause text-xs';
+                eq.classList.add('playing');
+            } else {
+                icon.className = 'fa-solid fa-play text-xs ml-0.5';
+                eq.classList.remove('playing');
+            }
+        }
+
+        function selectPresetTrack(trackId) {
+            appState.music.mode = 'preset';
+            appState.music.presetId = trackId;
+            saveStateToStorage();
+            syncMusicPlayerState();
+            renderPresetTracksInModal();
+            playMusic();
+            showToast(`🎵 Đã chuyển sang bản nhạc: ${document.getElementById('currentTrackTitle').textContent}`);
+        }
+
+        function handleAudioFileUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                appState.music.mode = 'custom';
+                appState.music.customTitle = file.name.replace(/\.[^/.]+$/, "");
+                appState.music.customSrc = e.target.result;
+                document.getElementById('uploadedAudioFileName').textContent = `✓ Đã tải: ${file.name}`;
+                saveStateToStorage();
+                syncMusicPlayerState();
+                renderPresetTracksInModal();
+                playMusic();
+                showToast(`🎧 Đã tải lên bài hát "${appState.music.customTitle}"!`);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function applyCustomAudioUrl() {
+            const url = document.getElementById('customAudioUrlInput').value.trim();
+            if (!url) {
+                showToast("⚠️ Vui lòng dán đường dẫn file nhạc (.mp3) trước!");
+                return;
+            }
+            appState.music.mode = 'custom';
+            appState.music.customTitle = "Nhạc từ đường dẫn riêng";
+            appState.music.customSrc = url;
+            saveStateToStorage();
+            syncMusicPlayerState();
+            renderPresetTracksInModal();
+            playMusic();
+            showToast("🎶 Đã áp dụng link nhạc mới!");
+        }
+
+        function updateVolume(val) {
+            appState.music.volume = parseFloat(val);
+            customAudioEl.volume = appState.music.volume;
+            saveStateToStorage();
+        }
+
+        /* =====================================================================
+           5. MỞ HỘP QUÀ MỞ ĐẦU & HIỆU ỨNG MÁY ĐÁNH CHỮ THƯ TAY
+        ===================================================================== */
+        function openBirthdayGift() {
+            const giftBox = document.getElementById('giftBox');
+            const intro = document.getElementById('introOverlay');
+            const main = document.getElementById('mainContent');
+
+            giftBox.classList.add('opened');
+            launchFireworksBurst(6);
+            playMusic();
+
+            setTimeout(() => {
+                intro.style.opacity = '0';
+                intro.style.pointerEvents = 'none';
+                main.classList.remove('opacity-0');
+                
+                setTimeout(() => {
+                    intro.style.display = 'none';
+                    startTypewriter(false);
+                }, 900);
+            }, 650);
+        }
+
+        let typewriterTimer = null;
+        function startTypewriter(reset = false) {
+            const container = document.getElementById('loveLetterContainer');
+            if (reset) clearTimeout(typewriterTimer);
+            if (isLiveEditMode) {
+                container.textContent = appState.texts.letterContent;
+                return;
+            }
+            container.textContent = '';
+            const text = appState.texts.letterContent;
+            let idx = 0;
+
+            function typeChar() {
+                if (idx < text.length && !isLiveEditMode) {
+                    container.textContent += text.charAt(idx);
+                    idx++;
+                    typewriterTimer = setTimeout(typeChar, 25);
+                }
+            }
+            typeChar();
+        }
+
+        /* =====================================================================
+           6. THỔI NẾN SINH NHẬT & VOUCHERS
+        ===================================================================== */
+        let candlesBlown = false;
+        let micStream = null;
+
+        function blowOutCandles() {
+            if (candlesBlown) return;
+            candlesBlown = true;
+
+            const flames = document.querySelectorAll('.flame');
+            const smokes = document.querySelectorAll('.smoke');
+            
+            flames.forEach((flame, idx) => {
+                setTimeout(() => {
+                    flame.classList.add('blown-out');
+                    if (smokes[idx]) {
+                        smokes[idx].classList.remove('rising');
+                        void smokes[idx].offsetWidth;
+                        smokes[idx].classList.add('rising');
+                    }
+                }, idx * 100);
+            });
+
+            setTimeout(() => {
+                document.getElementById('secretWishBox').classList.remove('hidden');
+                document.getElementById('blowCandleBtn').classList.add('hidden');
+                document.getElementById('micBlowBtn').classList.add('hidden');
+                document.getElementById('relightBtn').classList.remove('hidden');
+                launchFireworksBurst(12);
+                showToast("🎉 Chúc mừng sinh nhật! Điều ước đã được gửi lên bầu trời!");
+            }, 600);
+
+            if (micStream) {
+                micStream.getTracks().forEach(track => track.stop());
+                micStream = null;
+            }
+        }
+
+        function relightCandles() {
+            candlesBlown = false;
+            document.querySelectorAll('.flame').forEach(f => f.classList.remove('blown-out'));
+            document.getElementById('secretWishBox').classList.add('hidden');
+            document.getElementById('blowCandleBtn').classList.remove('hidden');
+            document.getElementById('micBlowBtn').classList.remove('hidden');
+            document.getElementById('relightBtn').classList.add('hidden');
+        }
+
+        async function enableMicBlow() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                micStream = stream;
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const source = audioContext.createMediaStreamSource(stream);
+                const analyser = audioContext.createAnalyser();
+                analyser.fftSize = 256;
+                source.connect(analyser);
+
+                const dataArray = new Uint8Array(analyser.frequencyBinCount);
+                document.getElementById('micBtnText').textContent = "Hãy thổi vào mic ngay...";
+                showToast("🎤 Micro đã sẵn sàng! Hãy thổi nhẹ vào mic để tắt nến nhé!");
+
+                function detectBlow() {
+                    if (candlesBlown || !micStream) return;
+                    analyser.getByteFrequencyData(dataArray);
+                    let sum = 0;
+                    for (let i = 0; i < dataArray.length; i++) sum += dataArray[i];
+                    if (sum / dataArray.length > 48) {
+                        blowOutCandles();
+                    } else {
+                        requestAnimationFrame(detectBlow);
+                    }
+                }
+                detectBlow();
+            } catch (err) {
+                showToast("Không truy cập được Micro, em bấm nút 'Thổi Nến' bên cạnh nhé!");
+            }
+        }
+
+        function redeemCoupon(cardEl, giftName) {
+            if (!cardEl.classList.contains('redeemed')) {
+                cardEl.classList.add('redeemed');
+                launchFireworksBurst(3);
+                showToast(`💖 Đã kích hoạt đặc quyền: "${giftName}"!`);
+            } else {
+                showToast(`✨ Đặc quyền "${giftName}" đã được lưu trong tim anh rồi!`);
+            }
+        }
+
+        /* =====================================================================
+           7. MODAL STUDIO TÙY CHỈNH & XUẤT FILE HTML ĐỘC LẬP
+        ===================================================================== */
+        function openCustomizerModal(defaultTab = 'text') {
+            populateModalFields();
+            switchModalTab(defaultTab);
+            const modal = document.getElementById('customizerModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCustomizerModal() {
+            const modal = document.getElementById('customizerModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function switchModalTab(tabName) {
+            document.querySelectorAll('.modal-tab-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById(`tabPanel-${tabName}`).classList.remove('hidden');
+
+            document.querySelectorAll('.modal-tab-btn').forEach(btn => {
+                btn.classList.remove('border-pink-500', 'text-white', 'bg-white/10');
+                btn.classList.add('border-transparent', 'text-pink-200/70');
+            });
+            const activeBtn = document.getElementById(`tabBtn-${tabName}`);
+            activeBtn.classList.add('border-pink-500', 'text-white', 'bg-white/10');
+            activeBtn.classList.remove('border-transparent', 'text-pink-200/70');
+        }
+
+        function populateModalFields() {
+            // Tab 1: Text fields
+            document.getElementById('field-recipientName').value = appState.texts.recipientName;
+            document.getElementById('field-senderName').value = appState.texts.senderName;
+            document.getElementById('field-dateBadge').value = appState.texts.dateBadge;
+            document.getElementById('field-stat1Val').value = appState.texts.stat1Val;
+            document.getElementById('field-heroSubtitle').value = appState.texts.heroSubtitle;
+            document.getElementById('field-letterContent').value = appState.texts.letterContent;
+
+            // Polaroids text fields
+            const pContainer = document.getElementById('modalPolaroidTextFields');
+            pContainer.innerHTML = '';
+            appState.polaroids.forEach((p, idx) => {
+                pContainer.innerHTML += `
+                    <div class="glass-card p-3.5 rounded-xl space-y-2">
+                        <div class="text-xs font-bold text-pink-300">Khung ảnh #${idx + 1}</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <input type="text" id="p-title-${idx}" value="${escapeAttr(p.title)}" placeholder="Tiêu đề ảnh" class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs">
+                            <input type="text" id="p-date-${idx}" value="${escapeAttr(p.date)}" placeholder="Ngày / Phụ đề" class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs">
+                        </div>
+                        <textarea id="p-note-${idx}" rows="2" placeholder="Lời nhắn mặt sau ảnh" class="w-full px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs">${escapeHtml(p.note)}</textarea>
+                    </div>
+                `;
+            });
+
+            // Vouchers text fields
+            const vContainer = document.getElementById('modalVoucherTextFields');
+            vContainer.innerHTML = '';
+            appState.vouchers.forEach((v, idx) => {
+                vContainer.innerHTML += `
+                    <div class="glass-card p-3 rounded-xl space-y-2">
+                        <div class="text-xs font-bold text-amber-200">${v.icon} Phiếu #${idx + 1}</div>
+                        <input type="text" id="v-title-${idx}" value="${escapeAttr(v.title)}" class="w-full px-2.5 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs">
+                        <input type="text" id="v-desc-${idx}" value="${escapeAttr(v.desc)}" class="w-full px-2.5 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs">
+                    </div>
+                `;
+            });
+
+            // Tab 2: Photo slots
+            const photoSlots = document.getElementById('modalPhotoSlots');
+            photoSlots.innerHTML = '';
+            appState.polaroids.forEach((p, idx) => {
+                photoSlots.innerHTML += `
+                    <div class="glass-card p-3.5 rounded-2xl flex flex-col gap-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-roseGold">Ảnh #${idx + 1}: ${escapeHtml(p.title)}</span>
+                            <button type="button" onclick="triggerSinglePhotoUpload(${idx})" class="px-3 py-1 rounded-lg bg-pink-500 hover:bg-pink-400 text-white text-xs font-bold transition">
+                                <i class="fa-solid fa-upload mr-1"></i> Tải ảnh lên
+                            </button>
+                        </div>
+                        <img id="modal-preview-${idx}" src="${p.img}" class="w-full h-36 object-cover rounded-xl bg-black/30">
+                        <input type="text" id="p-url-${idx}" value="${escapeAttr(p.img.startsWith('data:') ? '' : p.img)}" placeholder="Hoặc dán link ảnh (https://...)" onchange="updatePhotoFromUrl(${idx}, this.value)" class="w-full px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-[11px]">
+                    </div>
+                `;
+            });
+
+            // Tab 3: Music presets
+            renderPresetTracksInModal();
+            document.getElementById('volumeSlider').value = appState.music.volume ?? 0.7;
+        }
+
+        function renderPresetTracksInModal() {
+            const list = document.getElementById('presetTracksList');
+            list.innerHTML = '';
+            PRESET_TRACKS.forEach(track => {
+                const isSelected = appState.music.mode === 'preset' && appState.music.presetId === track.id;
+                list.innerHTML += `
+                    <div onclick="selectPresetTrack('${track.id}')" class="cursor-pointer p-3.5 rounded-2xl border transition flex items-center justify-between ${isSelected ? 'bg-pink-500/25 border-pink-400 shadow-lg' : 'glass-card border-white/10 hover:bg-white/10'}">
+                        <div>
+                            <div class="font-bold text-xs sm:text-sm text-white">${track.title}</div>
+                            <div class="text-[11px] text-pink-200/70">${track.subtitle}</div>
+                        </div>
+                        <div class="w-8 h-8 rounded-full flex items-center justify-center ${isSelected ? 'bg-pink-500 text-white' : 'bg-white/10 text-pink-200'}">
+                            <i class="fa-solid ${isSelected ? 'fa-volume-high' : 'fa-play'} text-xs"></i>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function saveModalFormChanges() {
+            appState.texts.recipientName = document.getElementById('field-recipientName').value.trim() || EMBEDDED_STATE.texts.recipientName;
+            appState.texts.senderName = document.getElementById('field-senderName').value.trim() || EMBEDDED_STATE.texts.senderName;
+            appState.texts.dateBadge = document.getElementById('field-dateBadge').value.trim() || EMBEDDED_STATE.texts.dateBadge;
+            appState.texts.stat1Val = document.getElementById('field-stat1Val').value.trim() || EMBEDDED_STATE.texts.stat1Val;
+            appState.texts.heroSubtitle = document.getElementById('field-heroSubtitle').value.trim() || EMBEDDED_STATE.texts.heroSubtitle;
+            appState.texts.letterContent = document.getElementById('field-letterContent').value.trim() || EMBEDDED_STATE.texts.letterContent;
+
+            appState.polaroids.forEach((p, idx) => {
+                const t = document.getElementById(`p-title-${idx}`);
+                const d = document.getElementById(`p-date-${idx}`);
+                const n = document.getElementById(`p-note-${idx}`);
+                if (t) p.title = t.value;
+                if (d) p.date = d.value;
+                if (n) p.note = n.value;
+            });
+
+            appState.vouchers.forEach((v, idx) => {
+                const t = document.getElementById(`v-title-${idx}`);
+                const d = document.getElementById(`v-desc-${idx}`);
+                if (t) v.title = t.value;
+                if (d) v.desc = d.value;
+            });
+
+            saveStateToStorage();
+            renderAll();
+            startTypewriter(true);
+            closeCustomizerModal();
+            showToast("✨ Đã lưu và cập nhật toàn bộ nội dung mới!");
+        }
+
+        function triggerSinglePhotoUpload(slotIndex) {
+            currentUploadingSlot = slotIndex;
+            document.getElementById('singlePhotoInput').click();
+        }
+
+        function handleSinglePhotoSelected(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const maxDim = 900;
+                    let w = img.width, h = img.height;
+                    if (w > maxDim || h > maxDim) {
+                        if (w > h) { h = (h / w) * maxDim; w = maxDim; }
+                        else { w = (w / h) * maxDim; h = maxDim; }
+                    }
+                    canvas.width = w;
+                    canvas.height = h;
+                    canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+                    const compressed = canvas.toDataURL('image/jpeg', 0.85);
+
+                    appState.polaroids[currentUploadingSlot].img = compressed;
+                    saveStateToStorage();
+                    renderPolaroids();
+                    const preview = document.getElementById(`modal-preview-${currentUploadingSlot}`);
+                    if (preview) preview.src = compressed;
+                    showToast(`📸 Đã cập nhật ảnh kỷ niệm #${currentUploadingSlot + 1}!`);
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+            event.target.value = '';
+        }
+
+        function updatePhotoFromUrl(idx, url) {
+            if (!url.trim()) return;
+            appState.polaroids[idx].img = url.trim();
+            saveStateToStorage();
+            renderPolaroids();
+            const preview = document.getElementById(`modal-preview-${idx}`);
+            if (preview) preview.src = url.trim();
+            showToast(`🖼️ Đã cập nhật link ảnh #${idx + 1}!`);
+        }
+
+        // Xuất ra file HTML hoàn chỉnh chứa mọi dữ liệu đã chỉnh sửa
+        function exportStandaloneHTML() {
+            try {
+                // Tắt live edit mode trước khi đóng gói
+                if (isLiveEditMode) toggleLiveEditMode();
+
+                let rawHtml = document.documentElement.outerHTML;
+                // Thay thế khối EMBEDDED_STATE gốc bằng dữ liệu hiện tại của người dùng
+                const stateJson = JSON.stringify(appState, null, 4);
+                const stateRegex = /const EMBEDDED_STATE = \{[\s\S]*?\n        \};/;
+                
+                if (stateRegex.test(rawHtml)) {
+                    rawHtml = rawHtml.replace(stateRegex, `const EMBEDDED_STATE = ${stateJson};`);
+                }
+
+                const blob = new Blob(['<!DOCTYPE html>\n' + rawHtml], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                const safeName = (appState.texts.recipientName || 'nguoi-yeu').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                a.href = url;
+                a.download = `chuc-mung-sinh-nhat-${safeName}.html`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                showToast("🎉 Đã tải xuống file HTML hoàn chỉnh! Bạn có thể gửi ngay cho người yêu!");
+            } catch (err) {
+                console.error(err);
+                showToast("⚠️ Có lỗi khi đóng gói file, hãy thử giảm dung lượng ảnh/nhạc.");
+            }
+        }
+
+        function resetAllData() {
+            localStorage.removeItem('romantic_bday_state_v2');
+            location.reload();
+        }
+
+        /* =====================================================================
+           8. BẦU TRỜI SAO LẤP LÁNH, PHÁO HOA & TIỆN ÍCH
+        ===================================================================== */
+        function initStarryBackground() {
+            const canvas = document.getElementById('bgCanvas');
+            const ctx = canvas.getContext('2d');
+            let stars = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                stars = Array.from({ length: 130 }, () => ({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 1.8 + 0.4,
+                    alpha: Math.random(),
+                    speed: Math.random() * 0.02 + 0.005,
+                    color: ['#ffffff', '#ffeaa7', '#ff9ff3', '#f7c59f'][Math.floor(Math.random() * 4)]
+                }));
+            }
+
+            window.addEventListener('resize', resize);
+            resize();
+
+            function drawStars() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                stars.forEach(s => {
+                    s.alpha += s.speed;
+                    if (s.alpha > 1 || s.alpha < 0.1) s.speed = -s.speed;
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = s.color;
+                    ctx.globalAlpha = Math.max(0.1, Math.min(1, s.alpha));
+                    ctx.fill();
+                });
+                ctx.globalAlpha = 1;
+                requestAnimationFrame(drawStars);
+            }
+            drawStars();
+        }
+
+        let particles = [];
+        function initFireworksCanvas() {
+            const canvas = document.getElementById('fireworksCanvas');
+            const ctx = canvas.getContext('2d');
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            function loop() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    const p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.vy += 0.06;
+                    p.alpha -= 0.015;
+
+                    if (p.alpha <= 0) {
+                        particles.splice(i, 1);
+                        continue;
+                    }
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.globalAlpha = p.alpha;
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+                requestAnimationFrame(loop);
+            }
+            loop();
+        }
+
+        function createFirework(x, y) {
+            const colors = ['#ff6b9d', '#ffeaa7', '#ff9ff3', '#54a0ff', '#f7c59f', '#ff4757'];
+            for (let i = 0; i < 55; i++) {
+                const angle = (Math.PI * 2 * i) / 55;
+                const speed = Math.random() * 5 + 2;
+                particles.push({
+                    x, y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    size: Math.random() * 3 + 1.5,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: 1
+                });
+            }
+        }
+
+        function launchFireworksBurst(count = 5) {
+            for (let i = 0; i < count; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * (window.innerWidth * 0.8) + window.innerWidth * 0.1;
+                    const y = Math.random() * (window.innerHeight * 0.45) + window.innerHeight * 0.1;
+                    createFirework(x, y);
+                }, i * 320);
+            }
+        }
+
+        document.addEventListener('click', function(e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable) return;
+            const heart = document.createElement('div');
+            heart.className = 'cursor-heart text-pink-400 text-lg';
+            heart.innerHTML = ['❤️', '💖', '✨', '🌸'][Math.floor(Math.random() * 4)];
+            heart.style.left = e.clientX + 'px';
+            heart.style.top = e.clientY + 'px';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 1200);
+        });
+
+        let toastTimeout = null;
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastText').textContent = msg;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 3500);
+        }
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+        function escapeAttr(str) {
+            return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+        }
+    </script>
+</body>
+</html>
